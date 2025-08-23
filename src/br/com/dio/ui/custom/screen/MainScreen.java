@@ -100,7 +100,7 @@ public class MainScreen {
             var hasErrors = boardService.hasErrors();
             var gameStatus = boardService.getStatus();
             var message = switch (gameStatus){
-                case NON_STARTED -> "O jogo não foi iniciado";
+                case NON_STARTED -> "O jogo não iniciou";
                 case INCOMPLETE -> "O jogo está imcompleto";
                 case COMPLETE -> "O jogo está completo";
             };

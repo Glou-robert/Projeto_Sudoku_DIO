@@ -113,7 +113,7 @@ public class Main {
 
     private static void showCurrentGame() {
         if (isNull(board)){
-            System.out.println("O jogo ainda não foi iniciado iniciado");
+            System.out.println("O jogo ainda não foi iniciado");
             return;
         }
 
@@ -130,7 +130,7 @@ public class Main {
 
     private static void showGameStatus() {
         if (isNull(board)){
-            System.out.println("O jogo ainda não foi iniciado iniciado");
+            System.out.println("O jogo ainda não foi iniciado");
             return;
         }
 
@@ -167,7 +167,7 @@ public class Main {
         }
 
         if (board.gameIsFinished()){
-            System.out.println("Parabéns você concluiu o jogo");
+            System.out.println("Parabéns você finalizou o jogo");
             showCurrentGame();
             board = null;
         } else if (board.hasErrors()) {
